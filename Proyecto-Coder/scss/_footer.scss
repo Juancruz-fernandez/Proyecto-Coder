@@ -1,0 +1,36 @@
+.site-footer {
+  background-color: $negro;
+  color: $blanco;
+  padding: 2rem 0;
+
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  p {
+    margin: 0;
+    font-weight: 700;
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  a {
+    color: rgba($blanco, 0.82);
+    text-decoration: none;
+
+    &:hover {
+      color: $dorado;
+    }
+  }
+}

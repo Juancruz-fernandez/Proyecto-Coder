@@ -1,0 +1,458 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #111111;
+  background-color: #f5f5f5;
+  font-family: "Noto Sans", Arial, sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Noto Serif JP", Georgia, serif;
+  font-weight: 700;
+}
+
+p {
+  color: inherit;
+  line-height: 1.7;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-light {
+  background-color: #eeeeee;
+}
+
+.section-heading {
+  max-width: 720px;
+  margin-bottom: 2rem;
+}
+
+.section-label {
+  color: #c9a227;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08rem;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.page-hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 48vh;
+  padding-top: 5rem;
+  color: #f5f5f5;
+}
+
+.page-hero h1 {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+}
+
+.sakura-card,
+.event-card,
+.timeline article,
+.course-card,
+.contact-info,
+.contact-form {
+  background-color: #ffffff;
+  border: 1px solid rgba(17, 17, 17, 0.08);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(17, 17, 17, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.sakura-card:hover,
+.event-card:hover,
+.timeline article:hover,
+.course-card:hover,
+.contact-info:hover,
+.contact-form:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 16px 40px rgba(17, 17, 17, 0.12);
+}
+
+.btn-sakura {
+  background-color: #bc002d;
+  color: #f5f5f5;
+  border: 2px solid #bc002d;
+  border-radius: 8px;
+  padding: 0.75rem 1.25rem;
+  font-weight: 700;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-sakura:hover {
+  background-color: #980024;
+  border-color: #980024;
+  color: #f5f5f5;
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(17, 17, 17, 0.12);
+}
+
+.btn-outline-light {
+  border-radius: 8px;
+  padding: 0.75rem 1.25rem;
+  font-weight: 700;
+}
+
+.site-header .navbar {
+  background-color: rgba(17, 17, 17, 0.94);
+  padding: 0.85rem 0;
+  backdrop-filter: blur(8px);
+}
+
+.site-header .navbar.navbar-scrolled {
+  box-shadow: 0 10px 25px rgba(17, 17, 17, 0.22);
+}
+
+.site-header .navbar-brand {
+  color: #f5f5f5;
+  font-family: "Noto Serif JP", Georgia, serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.site-header .navbar-brand:hover {
+  color: #c9a227;
+}
+
+.site-header .navbar-toggler {
+  border-color: rgba(245, 245, 245, 0.55);
+}
+
+.site-header .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.site-header .nav-link {
+  color: rgba(245, 245, 245, 0.84);
+  font-weight: 600;
+  margin-left: 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.site-header .nav-link:hover,
+.site-header .nav-link.active {
+  color: #c9a227;
+}
+
+.site-footer {
+  background-color: #111111;
+  color: #f5f5f5;
+  padding: 2rem 0;
+}
+
+.site-footer .footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.site-footer p {
+  margin: 0;
+  font-weight: 700;
+}
+
+.site-footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-footer a {
+  color: rgba(245, 245, 245, 0.82);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: #c9a227;
+}
+
+.hero-home {
+  min-height: 92vh;
+  background: linear-gradient(90deg, rgba(17, 17, 17, 0.78), rgba(17, 17, 17, 0.2)), url("https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=1600&q=80") center/cover;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  color: #f5f5f5;
+  padding-top: 5rem;
+}
+
+.hero__content {
+  max-width: 760px;
+}
+
+.hero h1 {
+  font-family: "Noto Serif JP", Georgia, serif;
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  line-height: 1.05;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  max-width: 650px;
+  font-size: 1.1rem;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.presentation .featured-img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border: 8px solid #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 16px 40px rgba(17, 17, 17, 0.12);
+}
+
+.highlight-grid,
+.events-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.event-card {
+  border-top: 4px solid #bc002d;
+}
+
+.event-card span {
+  color: #bc002d;
+  font-weight: 800;
+}
+
+.cta {
+  padding: 3rem 0;
+  background-color: #bc002d;
+  color: #f5f5f5;
+}
+
+.cta__box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.cta h2,
+.cta p {
+  margin: 0;
+}
+
+.historia-hero {
+  background: linear-gradient(rgba(17, 17, 17, 0.64), rgba(17, 17, 17, 0.5)), url("https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=1600&q=80") center/cover;
+}
+
+.timeline {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.timeline article {
+  position: relative;
+  border-left: 5px solid #c9a227;
+}
+
+.timeline span {
+  display: inline-block;
+  color: #bc002d;
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.institutional-box {
+  border: 2px solid #c9a227;
+  border-radius: 8px;
+  padding: 2rem;
+  background-color: #ffffff;
+}
+
+.cultura-hero {
+  background: linear-gradient(rgba(17, 17, 17, 0.64), rgba(17, 17, 17, 0.48)), url("https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1600&q=80") center/cover;
+}
+
+.culture-topics {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 4px solid #ffffff;
+  box-shadow: 0 10px 30px rgba(17, 17, 17, 0.1);
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+  filter: saturate(1.1);
+}
+
+.talleres-hero {
+  background: linear-gradient(rgba(17, 17, 17, 0.65), rgba(17, 17, 17, 0.52)), url("https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1600&q=80") center/cover;
+}
+
+.courses-flex {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.course-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.course-card .btn {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.table-sakura {
+  background-color: #ffffff;
+  border: 1px solid rgba(17, 17, 17, 0.08);
+}
+
+.table-sakura thead th {
+  background-color: #111111;
+  color: #f5f5f5;
+}
+
+.table-sakura tbody tr:hover {
+  background-color: rgba(201, 162, 39, 0.15);
+}
+
+.contacto-hero {
+  background: linear-gradient(rgba(17, 17, 17, 0.66), rgba(17, 17, 17, 0.5)), url("https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=1600&q=80") center/cover;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.contact-info ul {
+  padding-left: 1.2rem;
+}
+
+.contact-form .form-control,
+.contact-form .form-select {
+  border-radius: 8px;
+  border: 1px solid rgba(17, 17, 17, 0.18);
+}
+
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+  border-color: #bc002d;
+  box-shadow: 0 0 0 0.2rem rgba(188, 0, 45, 0.16);
+}
+
+.map-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 260px;
+  border: 2px solid #c9a227;
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(17, 17, 17, 0.08), rgba(188, 0, 45, 0.13));
+  color: #111111;
+  font-weight: 800;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.faq .accordion-button {
+  font-weight: 700;
+}
+
+.faq .accordion-button:not(.collapsed) {
+  color: #f5f5f5;
+  background-color: #bc002d;
+  box-shadow: none;
+}
+
+@media (min-width: 576px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .course-card {
+    width: calc(50% - 0.75rem);
+  }
+}
+
+@media (min-width: 768px) {
+  .highlight-grid,
+  .events-grid,
+  .culture-topics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .highlight-grid,
+  .events-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .culture-topics {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .course-card {
+    width: calc(25% - 1rem);
+  }
+
+  .contact-layout {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+}

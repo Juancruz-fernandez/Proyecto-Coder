@@ -1,0 +1,128 @@
+@import "variables";
+@import "mixins";
+@import "header";
+@import "footer";
+@import "home";
+@import "historia";
+@import "cultura";
+@import "talleres";
+@import "contacto";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: $negro;
+  background-color: $blanco;
+  font-family: $fuente-principal;
+}
+
+img {
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+  font-family: $fuente-titulos;
+  font-weight: 700;
+}
+
+p {
+  color: inherit;
+  line-height: 1.7;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-light {
+  background-color: $gris-claro;
+}
+
+.section-heading {
+  max-width: 720px;
+  margin-bottom: 2rem;
+}
+
+.section-label {
+  color: $dorado;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08rem;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.page-hero {
+  @include flex-center;
+  min-height: 48vh;
+  padding-top: 5rem;
+  color: $blanco;
+
+  h1 {
+    font-size: clamp(2.2rem, 6vw, 4rem);
+  }
+}
+
+.sakura-card {
+  @extend %card-base;
+}
+
+.btn-sakura {
+  @include boton-sakura($rojo-japon, $blanco);
+}
+
+.btn-outline-light {
+  border-radius: $radio;
+  padding: 0.75rem 1.25rem;
+  font-weight: 700;
+}
+
+@media (min-width: 576px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .course-card {
+    width: calc(50% - 0.75rem);
+  }
+}
+
+@media (min-width: 768px) {
+  .highlight-grid,
+  .events-grid,
+  .culture-topics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .highlight-grid,
+  .events-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .culture-topics {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .course-card {
+    width: calc(25% - 1rem);
+  }
+
+  .contact-layout {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+}

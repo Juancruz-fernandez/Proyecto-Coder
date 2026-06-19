@@ -1,0 +1,42 @@
+.site-header {
+  .navbar {
+    background-color: rgba($negro, 0.94);
+    padding: 0.85rem 0;
+    backdrop-filter: blur(8px);
+
+    &.navbar-scrolled {
+      box-shadow: 0 10px 25px rgba($negro, 0.22);
+    }
+  }
+
+  .navbar-brand {
+    color: $blanco;
+    font-family: $fuente-titulos;
+    font-size: 1.55rem;
+    font-weight: 700;
+
+    &:hover {
+      color: $dorado;
+    }
+  }
+
+  .navbar-toggler {
+    border-color: rgba($blanco, 0.55);
+  }
+
+  .navbar-toggler-icon {
+    filter: invert(1);
+  }
+
+  .nav-link {
+    color: rgba($blanco, 0.84);
+    font-weight: 600;
+    margin-left: 0.5rem;
+    transition: color 0.2s ease;
+
+    &:hover,
+    &.active {
+      color: $dorado;
+    }
+  }
+}

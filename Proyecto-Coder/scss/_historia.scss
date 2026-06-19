@@ -1,0 +1,29 @@
+.historia-hero {
+  background: linear-gradient(rgba($negro, 0.64), rgba($negro, 0.5)), url("https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=1600&q=80") center/cover;
+}
+
+.timeline {
+  display: grid;
+  gap: 1.25rem;
+
+  article {
+    @extend %card-base;
+    position: relative;
+    border-left: 5px solid $dorado;
+  }
+
+  span {
+    display: inline-block;
+    color: $rojo-japon;
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+  }
+}
+
+.institutional-box {
+  border: 2px solid $dorado;
+  border-radius: $radio;
+  padding: 2rem;
+  background-color: #ffffff;
+}

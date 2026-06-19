@@ -1,0 +1,57 @@
+.contacto-hero {
+  background: linear-gradient(rgba($negro, 0.66), rgba($negro, 0.5)), url("https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=1600&q=80") center/cover;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.contact-info,
+.contact-form {
+  @extend %card-base;
+}
+
+.contact-info {
+  ul {
+    padding-left: 1.2rem;
+  }
+}
+
+.contact-form {
+  .form-control,
+  .form-select {
+    border-radius: $radio;
+    border: 1px solid rgba($negro, 0.18);
+
+    &:focus {
+      border-color: $rojo-japon;
+      box-shadow: 0 0 0 0.2rem rgba($rojo-japon, 0.16);
+    }
+  }
+}
+
+.map-box {
+  @include flex-center;
+  min-height: 260px;
+  border: 2px solid $dorado;
+  border-radius: $radio;
+  background: linear-gradient(135deg, rgba($negro, 0.08), rgba($rojo-japon, 0.13));
+  color: $negro;
+  font-weight: 800;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.faq {
+  .accordion-button {
+    font-weight: 700;
+
+    &:not(.collapsed) {
+      color: $blanco;
+      background-color: $rojo-japon;
+      box-shadow: none;
+    }
+  }
+}
